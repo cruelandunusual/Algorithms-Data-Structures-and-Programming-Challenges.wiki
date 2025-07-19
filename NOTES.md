@@ -5,10 +5,10 @@ the Linked-List-Arithmetic idea is self-assigned; an idea which occurred to me w
 
 <div align="center">
 
-![alt text](https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/leetcode_alpha.png)
-![alt text][assets](K&R_cover_small.png)
-![alt text](.assets/think-like-a-programmer_cover_small.png)
-![alt text](.assets/EloquentJavaScript_cover_small.jpg)
+![LeetCode][leetcode]
+![The C Programming Language][k&r]
+![Eloquent JavaScript][elojs]
+![Think Like A Programmer][tlap]
 
 
 </div>
@@ -32,4 +32,7 @@ This way arbitrarily large integers can be represented, with a new node added to
 
 <!-- External Links -->
 
-[assets]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/
+[leetcode]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/leetcode_alpha.png
+[k&r]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/K%26R_cover_small.png
+[elojs]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/EloquentJavaScript_cover_small.jpg
+[tlap]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/think-like-a-programmer_cover_small.png
