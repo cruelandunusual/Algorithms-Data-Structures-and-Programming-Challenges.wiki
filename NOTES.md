@@ -5,8 +5,8 @@ the Linked-List-Arithmetic idea is self-assigned; an idea which occurred to me w
 
 <div align="center">
 
-![alt text](https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/tree/main/.assetsleetcode_alpha.png)
-![alt text](.assets/K&R_cover_small.png)
+![alt text](https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/leetcode_alpha.png)
+![alt text]([assets]K&R_cover_small.png)
 ![alt text](.assets/think-like-a-programmer_cover_small.png)
 ![alt text](.assets/EloquentJavaScript_cover_small.jpg)
 
@@ -32,4 +32,4 @@ This way arbitrarily large integers can be represented, with a new node added to
 
 <!-- External Links -->
 
-[assets]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/tree/main/.assets
+[assets]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/.assets/
