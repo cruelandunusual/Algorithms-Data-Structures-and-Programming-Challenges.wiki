@@ -5,7 +5,7 @@ the Linked-List-Arithmetic idea is self-assigned; an idea which occurred to me w
 
 <div align="center">
 
-![alt text]([assets]leetcode_alpha.png)
+![alt text](https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/tree/main/.assetsleetcode_alpha.png)
 ![alt text](.assets/K&R_cover_small.png)
 ![alt text](.assets/think-like-a-programmer_cover_small.png)
 ![alt text](.assets/EloquentJavaScript_cover_small.jpg)
