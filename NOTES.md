@@ -15,7 +15,7 @@ This is a self-assigned project, inspired by the linked list chapter in _**Think
 
 It occurred to me that you could use linked lists in **C++** to represent integers; each list node stores a single decimal digit of a full decimal integer.  
 This way arbitrarily large integers can be represented, limited essentially by RAM storage, not by processor word size.  
-I started by simply representing a decimal number in a linked list. The [initial code](https://raw.githubusercontent.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/refs/heads/main/Linked-List-Arithmetic/Double-Linked-List-Numbers/TLAP_double_linked_list_numbers.cpp) simply iterates through a list and displays the resulting integer.  
+I started by simply representing a decimal number in a linked list. The [initial code](https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/blob/main/Linked-List-Arithmetic/Double-Linked-List-Numbers/TLAP_double_linked_list_numbers.cpp) simply iterates through a list and displays the resulting integer.  
 ```cpp
 void printNumber(listNumber n)
 {
