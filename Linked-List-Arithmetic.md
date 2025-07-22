@@ -42,7 +42,7 @@ Ultimately, I thought it was interesting as a programming exercise and a good wa
 
 ---
 
-Creating a list is fairly straightforward; I pass a char array of characters representing a number, such as `char number[] = "12345"` to the `createNumber` function, which iterates through the array, setting the value of the digit member int to the current array character.
+Creating a list is fairly straightforward; I pass a char array of characters representing a number, such as `char number[] = "12345"` to the `createNumber` function, which iterates through the array, creating a new node for the current array char, and setting the node’s member int to the character’s integer value.
 ```cpp
 int ASCII_OFFSET = 48; /* we'll use this to get the correct integer value of a numerical character, e.g.
 the character 7 is stored as the character code value 55, so when we treat the value as an integer,
