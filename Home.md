@@ -34,6 +34,6 @@ These are notes on my solutions to the programming problems and exercises in the
 [binsearch]: Binary-Search.md
 [bitmanip]: Bit-Manipulation.md
 [grids]: Grids-and-Histograms.md
-[linkedlist]: Linked-List-Arithmetic.md
+[linkedlist]: Linked-List-Arithmetic
 [herke]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/wiki/Linked-List-Arithmetic
 
