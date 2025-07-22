@@ -1,18 +1,16 @@
 These are notes on my solutions to the programming problems and exercises in the Algorithms, Data Structures and Programming Challenges repository.  
 
-### Binary-Hex-Decimal
+### [Binary-Hex-Decimal][binhexdec]
 
-### Binary-Search
+### [Binary-Search][binsearch]
 
-### Bit-Manipulation  
+### [Bit-Manipulation][bitmanip]  
 
-### Grids and Histograms
+### [Grids and Histograms][grids]
 
 ### [Linked List Arithmetic][linkedlist]
 
-### [herke][herke]
-
-### Puzzles
+### [Puzzles][puzzles]
 
 
 
@@ -30,10 +28,10 @@ These are notes on my solutions to the programming problems and exercises in the
 [cppy]: https://raw.githubusercontent.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/main/.assets/computation-and-programming-python.jpg
 
 <!-- document links -->
-[binhexdec]: Binary-Hex-Decimal.md
-[binsearch]: Binary-Search.md
-[bitmanip]: Bit-Manipulation.md
-[grids]: Grids-and-Histograms.md
+[binhexdec]: Binary-Hex-Decimal
+[binsearch]: Binary-Search
+[bitmanip]: Bit-Manipulation
+[grids]: Grids-and-Histograms
 [linkedlist]: Linked-List-Arithmetic
-[herke]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/wiki/Linked-List-Arithmetic
+[puzzles]: Puzzles
 
