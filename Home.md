@@ -10,6 +10,8 @@ These are notes on my solutions to the programming problems and exercises in the
 
 ### [Linked List Arithmetic][linkedlist]
 
+### [herke][herke]
+
 ### Puzzles
 
 
@@ -33,4 +35,5 @@ These are notes on my solutions to the programming problems and exercises in the
 [bitmanip]: Bit-Manipulation.md
 [grids]: Grids-and-Histograms.md
 [linkedlist]: Linked-List-Arithmetic.md
+[herke]: https://github.com/cruelandunusual/Algorithms-Data-Structures-and-Programming-Challenges/wiki/Linked-List-Arithmetic
 
