@@ -36,7 +36,7 @@ However, due to alignment requirements, most 64-bit systems will *pad* the struc
 So, the struct will likely be 24 bytes in memory. A 30 digit integer would therefore be:  
 30 nodes × 24 bytes = 720 bytes
 
-So it's not very memory efficient to store integers in this way, but a 30 digit number is considerably bigger than the biggest `unsigned int` possible in 64-bit architecture, and in any case 720 bytes is *nothing* compared to the many multiples of gigabytes of RAM most modern machines have. Even in 2014 when I originally wrote this, 720 bytes was dwarfed by total RAM capacity.  
+So it's not very memory efficient to store integers in this way, but a 30 digit number is considerably bigger than the biggest `unsigned int` possible in 64-bit architecture (18,446,744,073,709,551,615 -- a 20 digit integer), and in any case 720 bytes is *nothing* compared to the many multiples of gigabytes of RAM most modern machines have. Even in 2014 when I originally wrote this, 720 bytes was dwarfed by total RAM capacity.  
 
 Ultimately, I thought it was interesting as a programming exercise and a good way to consolidate what I'd learned.
 
@@ -89,7 +89,7 @@ struct listNode {
 };
 typedef listNode* listNumber;
 ```
-That's 8 bytes less than the initial definition. Even though a 64-bit machine will pad the 12 bytes to 16 to align the memory, it's still substantially less than 16 bytes for my initial definition. 
+That's 8 bytes less than the initial definition. Even though a 64-bit machine will pad the 12 bytes to 16 to align the memory, it's still substantially less than 24 bytes for my initial definition. 
 
 In the code I've named the pointer to the next node `next` but it could equally be called `previous` (or anything at all as long as you use it consistently). The pointer doesn't *inherently* point to the next node, and the same pointer could be used to iterate through the list in either direction.  
 
