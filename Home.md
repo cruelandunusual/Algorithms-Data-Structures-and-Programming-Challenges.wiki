@@ -12,6 +12,8 @@ These are notes on my solutions to the programming problems and exercises in the
 
 ### [Puzzles][puzzles]
 
+### [Recursion][recursion]
+
 
 
 
@@ -34,4 +36,6 @@ These are notes on my solutions to the programming problems and exercises in the
 [grids]: Grids-and-Histograms
 [linkedlist]: Linked-List-Arithmetic
 [puzzles]: Puzzles
+[recursion]: Recursion
+
 
